@@ -1,0 +1,4 @@
+doclayout-yolo
+PyMuPDF
+opencv-python
+numpy
